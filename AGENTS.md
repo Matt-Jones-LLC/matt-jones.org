@@ -40,9 +40,11 @@ The domain setup and its rollback are recorded in `docs/hosting.md`.
 - matt-jones.org is Matt's professional page: who he is, what he is working on, his experience
   and how to reach him, written in plain resume language. It has its own look in
   `site/assets/main.css`: no images, no web fonts, no shared banner.
-- **Held back since 2026-11-24.** coolmatt.games, coolmattgames.io and flashisdead.com are not ready
-  to be public and all forward to this page. Describe that work here, marked "In development", but
-  do not link to those addresses, print them, or publish their art. `tests/test_site.py` enforces
+- **Held back since 2026-11-24.** coolmattgames.io and flashisdead.com are not ready to be public.
+  On 2026-12-21 Matt asked for the home page to link coolmatt.games (the arcade); that is the only
+  address allowed. Matt also asked for coolmattgames.io and flashisdead.com to forward to the
+  arcade; that is a registrar change only he can make, and until it is done they forward here. Describe that work here, marked "In development", but
+  do not link to the held-back addresses, print them, or publish their art. `tests/test_site.py` enforces
   this. Change it only when Matt says a site is ready.
 - Every statement about Matt's experience must come from his own resume or from the projects
   themselves. Do not add figures, titles or employers he has not supplied.
