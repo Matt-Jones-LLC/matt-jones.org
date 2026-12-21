@@ -39,7 +39,8 @@ def test_published_pages_have_resolvable_local_links():
                 assert url.fragment in page.ids, (file, link)
 
 
-HELD_BACK = ("coolmatt.games", "coolmattgames.io", "flashisdead.com")
+# Matt asked on 2026-12-21 for matt-jones.org to link the arcade, so coolmatt.games is allowed.
+HELD_BACK = ("coolmattgames.io", "flashisdead.com")
 
 
 def test_home_page_identity_and_sole_leadership():
